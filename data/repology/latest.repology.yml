@@ -130,6 +130,17 @@
     - mail@fabian-affolter.ch
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: tfsec
+  visiblename: tfsec
+  version: 1.28.14
+  origversion: null
+  status: newest
+  summary: Static analysis powered security scanner for terraform code
+  maintainers:
+    - mail@fabian-affolter.ch
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: tfsec
   visiblename: tfsec
