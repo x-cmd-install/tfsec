@@ -173,3 +173,31 @@
   status: newest
   licenses:
     - MIT
+- repo: vaur
+  srcname: tfsec
+  binname: tfsec
+  visiblename: tfsec
+  version: 1.28.14
+  origversion: 1.28.14-1
+  status: newest
+  summary: Static analysis powered security scanner for your terraform code
+  maintainers:
+    - madddi@aur
+    - greut@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: tfsec-bin
+  binname: tfsec-bin
+  visiblename: tfsec-bin
+  version: 1.28.14
+  origversion: 1.28.14-1
+  status: newest
+  summary: Static analysis powered security scanner for your terraform code
+  maintainers:
+    - greut@aur
+    - madddi@aur
+    - liamg@aur
+    - autoupdatebot@aur
+  licenses:
+    - MIT
